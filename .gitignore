@@ -1,0 +1,11 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor directories
+.vscode/
+.idea/
+
+# Ignore node modules / logs if any
+node_modules/
+*.log
